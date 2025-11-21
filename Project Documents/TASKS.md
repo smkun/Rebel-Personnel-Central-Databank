@@ -59,9 +59,9 @@
 3. ~~Add Star Wars fonts and enhanced easter eggs~~ ✅ (Completed: 2025-11-21)
 4. Fix Tailwind v4 linting warnings and PostCSS module type
 5. Add font preloading for performance optimization
-6. Test PDF downloads across all characters
+6. ~~Test PDF downloads across all characters~~ ✅ (Completed: 2025-11-21)
 7. Run npm audit and fix security vulnerabilities
-8. Verify mobile responsiveness
+8. ~~Verify mobile responsiveness~~ ✅ (Completed: 2025-11-21)
 9. ~~Implement sort functionality for character grid~~ (Removed: 2025-11-21)
 
 ## Maintenance

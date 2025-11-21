@@ -8,7 +8,7 @@ interface BaseLayoutProps {
 }
 
 export function BaseLayout({ children, title = 'REBEL PERSONNEL CENTRAL DATABANK', showBackButton = false }: BaseLayoutProps) {
-  const [showEasterEgg, setShowEasterEgg] = useState(true);
+  const showEasterEgg = true; // Always show the Aurebesh message
   const [isTranslated, setIsTranslated] = useState(false);
   const navigate = useNavigate();
 
