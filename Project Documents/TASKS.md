@@ -30,7 +30,7 @@
 ## Newly Discovered Tasks
 - [ ] Improve species extraction from .docx files (currently showing "Unknown")
 - [x] Copy character portrait images to `/web/public/images` (Completed: 2025-11-21)
-- [ ] Update Character interface in `/packages/types` to match JSON structure
+- [x] Update Character interface in `/packages/types` to match JSON structure (Completed: 2025-11-21)
 - [ ] Create API endpoint to serve character data
 
 ## Next 5 tasks to run
