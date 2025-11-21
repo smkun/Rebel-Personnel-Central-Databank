@@ -40,8 +40,8 @@ async function parseCharacterDocx(filePath) {
       }
     }
     
-    // Extract full backstory text
-    const backstory = text.trim();
+    // Extract full backstory text and clean up excessive blank lines
+    const backstory = text.trim().replace(/\n{3,}/g, '\n\n');
     
     const imageFileName = matchingImage ? matchingImage.replace('.png', '.webp') : `${fileName}.webp`;
     
