@@ -23,10 +23,12 @@ async function parseCharacterDocx(filePath) {
     const lines = text.split('\n').filter(line => line.trim());
     
     // Find matching image file (with species suffix)
+    // Extract first word of character name for matching (e.g., "DEEKA OF BRIGHT TREE" -> "Deeka")
+    const firstWord = fileName.split(/\s+/)[0];
     const imageFiles = await fs.readdir(path.join(__dirname, '..', 'Source FIles'));
     const matchingImage = imageFiles.find(f => 
       f.endsWith('.png') && 
-      f.toLowerCase().startsWith(fileName.toLowerCase().replace(/\s+/g, ''))
+      f.toLowerCase().startsWith(firstWord.toLowerCase())
     );
     
     // Extract species from image filename (e.g., "DavinKorr-Human.png" -> "Human")
