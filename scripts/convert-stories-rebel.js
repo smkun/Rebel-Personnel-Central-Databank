@@ -48,7 +48,7 @@ async function parseCharacterDocx(filePath) {
       backstory,
       affiliation: 'Rebel Alliance',
       status: 'Active',
-      imageUrl: `/images/${fileName}.png`,
+      imageUrl: `/images/${fileName.replace(/\s+/g, '')}.webp`,
       createdAt: new Date().toISOString(),
     };
   } catch (error) {
