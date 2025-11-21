@@ -102,12 +102,12 @@ export function CharacterDetail() {
           {/* Right Column - Backstory */}
           <div className="lg:col-span-2">
             <div className="bg-stone-800 border-2 border-yellow-500 rounded-lg p-6">
-              <h2 className="font-heading text-2xl text-yellow-500 mb-4 flex items-center gap-2">
+              <h2 className="font-heading text-2xl text-yellow-500 mb-2 flex items-center gap-2">
                 <span className="text-red-500">■</span> CLASSIFIED DOSSIER
               </h2>
               <div className="prose prose-invert prose-stone max-w-none">
                 <div className="text-stone-300 whitespace-pre-wrap leading-relaxed">
-                  {character.backstory}
+                  {character.backstory.trim()}
                 </div>
               </div>
             </div>
