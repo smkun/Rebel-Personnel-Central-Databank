@@ -14,7 +14,7 @@
 - [x] Create `convert-stories-rebel.js` script (Completed: 2025-11-21)
 - [x] Process source `.docx` files (Completed: 2025-11-21)
 - [x] Optimize character portraits (Completed: 2025-11-21)
-- [ ] Verify MDX generation (Completed: )
+- [x] Verify MDX generation (Completed: 2025-11-21) - Using JSON for character data
 
 ### Phase 3: UI/UX Implementation
 
@@ -38,6 +38,11 @@
 - [x] Copy character portrait images to `/web/public/images` (Completed: 2025-11-21)
 - [x] Update Character interface in `/packages/types` to match JSON structure (Completed: 2025-11-21)
 - [x] Create API endpoint to serve character data (Completed: 2025-11-21)
+- [x] Fix character sheet download to use PDFs instead of JSON (Completed: 2025-11-21)
+- [x] Fix character portrait cropping issue (object-contain) (Completed: 2025-11-21)
+- [x] Create Wings of Defiance campaign story page (Completed: 2025-11-21)
+- [x] Add Star Wars fonts (Distant Galaxy and Aurebesh) (Completed: 2025-11-21)
+- [x] Enhance Konami code easter egg with font translation (Completed: 2025-11-21)
 
 ## Next 5 tasks to run
 
@@ -50,10 +55,14 @@
 ## Suggested Next 5 Tasks
 
 1. ~~Add "Wings of Defiance" easter eggs to UI~~ ✅ (Completed: 2025-11-21)
-2. Fix Tailwind v4 linting warnings
-3. Run npm audit and fix security vulnerabilities
-4. Verify mobile responsiveness
-5. Implement sort functionality for character grid
+2. ~~Create Wings of Defiance campaign page~~ ✅ (Completed: 2025-11-21)
+3. ~~Add Star Wars fonts and enhanced easter eggs~~ ✅ (Completed: 2025-11-21)
+4. Fix Tailwind v4 linting warnings and PostCSS module type
+5. Add font preloading for performance optimization
+6. Test PDF downloads across all characters
+7. Run npm audit and fix security vulnerabilities
+8. Verify mobile responsiveness
+9. Implement sort functionality for character grid
 
 ## Maintenance
 
