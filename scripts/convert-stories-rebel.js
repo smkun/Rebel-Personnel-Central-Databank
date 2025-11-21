@@ -38,8 +38,8 @@ async function parseCharacterDocx(filePath) {
       }
     }
     
-    // Extract backstory (usually the largest text block)
-    const backstory = text.substring(0, 500).trim() + '...';
+    // Extract full backstory text
+    const backstory = text.trim();
     
     return {
       id: fileName.toLowerCase().replace(/\s+/g, '-'),
