@@ -11,7 +11,7 @@
 ### Phase 2: Content Engineering
 - [x] Create `convert-stories-rebel.js` script (Completed: 2025-11-21)
 - [x] Process source `.docx` files (Completed: 2025-11-21)
-- [ ] Optimize character portraits (Completed: )
+- [x] Optimize character portraits (Completed: 2025-11-21)
 - [ ] Verify MDX generation (Completed: )
 
 ### Phase 3: UI/UX Implementation
@@ -29,7 +29,7 @@
 
 ## Newly Discovered Tasks
 - [ ] Improve species extraction from .docx files (currently showing "Unknown")
-- [ ] Copy character portrait images to `/web/public/images`
+- [x] Copy character portrait images to `/web/public/images` (Completed: 2025-11-21)
 - [ ] Update Character interface in `/packages/types` to match JSON structure
 - [ ] Create API endpoint to serve character data
 
