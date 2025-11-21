@@ -1,5 +1,6 @@
 export interface Character {
   id: string;
+  fileId: string;
   name: string;
   species: string;
   backstory: string;

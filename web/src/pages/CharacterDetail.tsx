@@ -93,7 +93,7 @@ export function CharacterDetail() {
                 </div>
                 <div>
                   <div className="text-xs text-stone-500 uppercase tracking-wide mb-1">File ID</div>
-                  <div className="text-sm text-stone-400 font-mono">{character.id}</div>
+                  <div className="text-sm text-stone-400 font-mono">{character.fileId}</div>
                 </div>
               </div>
             </div>

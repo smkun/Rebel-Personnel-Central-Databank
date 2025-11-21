@@ -45,8 +45,18 @@ async function parseCharacterDocx(filePath) {
     
     const imageFileName = matchingImage ? matchingImage.replace('.png', '.webp') : `${fileName}.webp`;
     
+    // Generate a fictional Rebel Alliance file ID
+    // Format: RA-[SECTOR]-[YEAR]-[SEQUENCE]
+    // Using character name to generate consistent but fictional-looking IDs
+    const nameHash = fileName.split('').reduce((acc, char) => acc + char.charCodeAt(0), 0);
+    const sector = String.fromCharCode(65 + (nameHash % 26)) + String.fromCharCode(65 + ((nameHash * 7) % 26));
+    const year = 3 + (nameHash % 5); // Years 3-7 ABY (After Battle of Yavin)
+    const sequence = String(1000 + (nameHash % 9000)).padStart(4, '0');
+    const fileId = `RA-${sector}-${year}ABY-${sequence}`;
+    
     return {
       id: fileName.toLowerCase().replace(/\s+/g, '-'),
+      fileId,
       name,
       species,
       backstory,
