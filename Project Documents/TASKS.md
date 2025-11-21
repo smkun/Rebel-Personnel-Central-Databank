@@ -18,7 +18,7 @@
 - [ ] Update `BaseLayout` styles (Completed: )
 - [ ] Style `StoryCard` component (Completed: )
 - [x] Build Character Grid page (Completed: 2025-11-21)
-- [ ] Build Character Detail page (Completed: )
+- [x] Build Character Detail page (Completed: 2025-11-21)
 - [ ] Implement sort functionality (Completed: )
 
 ### Phase 4: Polish & Easter Eggs
