@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import type { Character, ApiResponse } from '@rpcd/types';
+import { BaseLayout } from '../components/BaseLayout';
 
 const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001';
 
@@ -35,43 +36,34 @@ export function CharacterDetail() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-stone-900 flex items-center justify-center">
-        <div className="text-yellow-500 font-heading text-2xl">Loading personnel data...</div>
-      </div>
+      <BaseLayout showBackButton>
+        <div className="flex items-center justify-center min-h-[60vh]">
+          <div className="text-yellow-500 font-heading text-2xl">Loading personnel data...</div>
+        </div>
+      </BaseLayout>
     );
   }
 
   if (error || !character) {
     return (
-      <div className="min-h-screen bg-stone-900 flex items-center justify-center">
-        <div className="text-center">
-          <div className="text-red-500 font-heading text-2xl mb-4">
-            {error || 'Character not found'}
+      <BaseLayout showBackButton>
+        <div className="flex items-center justify-center min-h-[60vh]">
+          <div className="text-center">
+            <div className="text-red-500 font-heading text-2xl mb-4">
+              {error || 'Character not found'}
+            </div>
+            <Link to="/" className="text-yellow-500 hover:text-yellow-400 underline">
+              Return to Personnel Database
+            </Link>
           </div>
-          <Link to="/" className="text-yellow-500 hover:text-yellow-400 underline">
-            Return to Personnel Database
-          </Link>
         </div>
-      </div>
+      </BaseLayout>
     );
   }
 
   return (
-    <div className="min-h-screen bg-stone-900 text-stone-100">
-      {/* Header */}
-      <header className="border-b-2 border-yellow-500 bg-stone-800 py-6">
-        <div className="container mx-auto px-4">
-          <Link to="/" className="text-yellow-500 hover:text-yellow-400 mb-2 inline-block">
-            ← Back to Database
-          </Link>
-          <h1 className="font-heading text-4xl text-yellow-500">
-            PERSONNEL FILE: {character.name}
-          </h1>
-        </div>
-      </header>
-
-      {/* Character Detail */}
-      <main className="container mx-auto px-4 py-8">
+    <BaseLayout title={`PERSONNEL FILE: ${character.name}`} showBackButton>
+      <div className="container mx-auto px-4 py-8">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {/* Left Column - Image & Stats */}
           <div className="lg:col-span-1">
@@ -121,16 +113,7 @@ export function CharacterDetail() {
             </div>
           </div>
         </div>
-      </main>
-
-      {/* Footer */}
-      <footer className="border-t-2 border-yellow-500 bg-stone-800 py-4 mt-12">
-        <div className="container mx-auto px-4 text-center">
-          <p className="text-stone-500 text-sm font-mono">
-            Wings of Defiance // May the Force be with us
-          </p>
-        </div>
-      </footer>
-    </div>
+      </div>
+    </BaseLayout>
   );
 }

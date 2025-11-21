@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import type { Character, ApiResponse } from '@rpcd/types';
 import { CharacterCard } from '../components/CharacterCard';
+import { BaseLayout } from '../components/BaseLayout';
 
 const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001';
 
@@ -32,36 +33,27 @@ export function CharacterGrid() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-stone-900 flex items-center justify-center">
-        <div className="text-yellow-500 font-heading text-2xl">Loading personnel data...</div>
-      </div>
+      <BaseLayout>
+        <div className="flex items-center justify-center min-h-[60vh]">
+          <div className="text-yellow-500 font-heading text-2xl">Loading personnel data...</div>
+        </div>
+      </BaseLayout>
     );
   }
 
   if (error) {
     return (
-      <div className="min-h-screen bg-stone-900 flex items-center justify-center">
-        <div className="text-red-500 font-heading text-2xl">Error: {error}</div>
-      </div>
+      <BaseLayout>
+        <div className="flex items-center justify-center min-h-[60vh]">
+          <div className="text-red-500 font-heading text-2xl">Error: {error}</div>
+        </div>
+      </BaseLayout>
     );
   }
 
   return (
-    <div className="min-h-screen bg-stone-900 text-stone-100">
-      {/* Header */}
-      <header className="border-b-2 border-yellow-500 bg-stone-800 py-6">
-        <div className="container mx-auto px-4">
-          <h1 className="font-heading text-4xl text-yellow-500 mb-2">
-            REBEL PERSONNEL CENTRAL DATABANK
-          </h1>
-          <p className="text-stone-400 font-mono text-sm">
-            CLASSIFIED // ALLIANCE EYES ONLY
-          </p>
-        </div>
-      </header>
-
-      {/* Character Grid */}
-      <main className="container mx-auto px-4 py-8">
+    <BaseLayout>
+      <div className="container mx-auto px-4 py-8">
         <div className="mb-6">
           <p className="text-stone-400">
             <span className="text-yellow-500 font-heading">{characters.length}</span> personnel records found
@@ -73,16 +65,7 @@ export function CharacterGrid() {
             <CharacterCard key={character.id} character={character} />
           ))}
         </div>
-      </main>
-
-      {/* Footer */}
-      <footer className="border-t-2 border-yellow-500 bg-stone-800 py-4 mt-12">
-        <div className="container mx-auto px-4 text-center">
-          <p className="text-stone-500 text-sm font-mono">
-            Wings of Defiance // May the Force be with us
-          </p>
-        </div>
-      </footer>
-    </div>
+      </div>
+    </BaseLayout>
   );
 }
