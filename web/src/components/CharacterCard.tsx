@@ -14,7 +14,7 @@ export function CharacterCard({ character }: CharacterCardProps) {
           <img
             src={character.imageUrl}
             alt={character.name}
-            className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+            className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300"
           />
           <div className="absolute top-2 right-2 bg-stone-900/90 px-2 py-1 rounded text-xs font-mono text-yellow-500">
             {character.species}

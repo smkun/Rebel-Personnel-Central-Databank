@@ -7,6 +7,7 @@ export interface Character {
   affiliation: string;
   status: string;
   imageUrl: string;
+  pdfUrl: string;
   createdAt: string;
 }
 

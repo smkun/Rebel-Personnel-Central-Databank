@@ -21,8 +21,9 @@ export default {
       },
       fontFamily: {
         sans: ['"Exo 2"', 'sans-serif'],
-        heading: ['Rajdhani', 'sans-serif'],
+        heading: ['"Distant Galaxy"', 'Rajdhani', 'sans-serif'],
         mono: ['"Roboto Mono"', 'monospace'],
+        symbols: ['"Distant Galaxy Symbols"', 'monospace'],
       },
     },
   },

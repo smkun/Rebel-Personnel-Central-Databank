@@ -8,7 +8,8 @@
     "affiliation": "Rebel Alliance",
     "status": "Active",
     "imageUrl": "/images/DavinKorr-Human.webp",
-    "createdAt": "2025-11-21T15:26:11.518Z"
+    "pdfUrl": "/pdfs/Davin Korr.pdf",
+    "createdAt": "2025-11-21T16:02:28.295Z"
   },
   {
     "id": "deeka-of-bright-tree",
@@ -19,7 +20,8 @@
     "affiliation": "Rebel Alliance",
     "status": "Active",
     "imageUrl": "/images/Deeka-Ewok.webp",
-    "createdAt": "2025-11-21T15:26:11.540Z"
+    "pdfUrl": "/pdfs/Deeka of Bright Tree.pdf",
+    "createdAt": "2025-11-21T16:02:28.317Z"
   },
   {
     "id": "eddick-kael",
@@ -30,7 +32,8 @@
     "affiliation": "Rebel Alliance",
     "status": "Active",
     "imageUrl": "/images/EddickKael-Rhodian.webp",
-    "createdAt": "2025-11-21T15:26:11.561Z"
+    "pdfUrl": "/pdfs/Eddick Kael.pdf",
+    "createdAt": "2025-11-21T16:02:28.336Z"
   },
   {
     "id": "garron-vosh",
@@ -41,7 +44,8 @@
     "affiliation": "Rebel Alliance",
     "status": "Active",
     "imageUrl": "/images/GarronVesh-Human.webp",
-    "createdAt": "2025-11-21T15:26:11.580Z"
+    "pdfUrl": "/pdfs/GARRON VOSH.pdf",
+    "createdAt": "2025-11-21T16:02:28.355Z"
   },
   {
     "id": "hakk-garak",
@@ -52,7 +56,8 @@
     "affiliation": "Rebel Alliance",
     "status": "Active",
     "imageUrl": "/images/HakkGarak-Wookie.webp",
-    "createdAt": "2025-11-21T15:26:11.598Z"
+    "pdfUrl": "/pdfs/HAKK GARAK.pdf",
+    "createdAt": "2025-11-21T16:02:28.371Z"
   },
   {
     "id": "rytar-fenn",
@@ -63,7 +68,8 @@
     "affiliation": "Rebel Alliance",
     "status": "Active",
     "imageUrl": "/images/RytarFenn-Sullustan.webp",
-    "createdAt": "2025-11-21T15:26:11.616Z"
+    "pdfUrl": "/pdfs/Rytar Fenn.pdf",
+    "createdAt": "2025-11-21T16:02:28.386Z"
   },
   {
     "id": "torvok-brell",
@@ -74,7 +80,8 @@
     "affiliation": "Rebel Alliance",
     "status": "Active",
     "imageUrl": "/images/TorvokBrell-Bothan.webp",
-    "createdAt": "2025-11-21T15:26:11.630Z"
+    "pdfUrl": "/pdfs/Torvok Brell.pdf",
+    "createdAt": "2025-11-21T16:02:28.399Z"
   },
   {
     "id": "verik-jallo",
@@ -85,7 +92,8 @@
     "affiliation": "Rebel Alliance",
     "status": "Active",
     "imageUrl": "/images/VerikJallo-Human.webp",
-    "createdAt": "2025-11-21T15:26:11.645Z"
+    "pdfUrl": "/pdfs/Verik Jallo.pdf",
+    "createdAt": "2025-11-21T16:02:28.412Z"
   },
   {
     "id": "vos-tarsk",
@@ -96,7 +104,8 @@
     "affiliation": "Rebel Alliance",
     "status": "Active",
     "imageUrl": "/images/VosTarsk-Zabrak.webp",
-    "createdAt": "2025-11-21T15:26:11.658Z"
+    "pdfUrl": "/pdfs/Vos Tarsk.pdf",
+    "createdAt": "2025-11-21T16:02:28.424Z"
   },
   {
     "id": "zenn-kiaran",
@@ -107,6 +116,7 @@
     "affiliation": "Rebel Alliance",
     "status": "Active",
     "imageUrl": "/images/ZennKiAran-TwiLek.webp",
-    "createdAt": "2025-11-21T15:26:11.673Z"
+    "pdfUrl": "/pdfs/ZENN KIARAN.pdf",
+    "createdAt": "2025-11-21T16:02:28.437Z"
   }
 ]

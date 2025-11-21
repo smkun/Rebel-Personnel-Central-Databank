@@ -71,7 +71,7 @@ export function CharacterDetail() {
               <img
                 src={character.imageUrl}
                 alt={character.name}
-                className="w-full aspect-square object-cover"
+                className="w-full aspect-square object-contain bg-stone-900"
               />
               <div className="p-6 space-y-4">
                 <div>
@@ -93,7 +93,14 @@ export function CharacterDetail() {
                 </div>
                 <div>
                   <div className="text-xs text-stone-500 uppercase tracking-wide mb-1">File ID</div>
-                  <div className="text-sm text-stone-400 font-mono">{character.fileId}</div>
+                  <div className="text-sm text-stone-400 font-mono mb-2">{character.fileId}</div>
+                  <a
+                    href={character.pdfUrl}
+                    download
+                    className="inline-block px-3 py-1 bg-yellow-500 text-stone-900 font-heading rounded hover:bg-yellow-600 transition-colors"
+                  >
+                    Download Sheet
+                  </a>
                 </div>
               </div>
             </div>

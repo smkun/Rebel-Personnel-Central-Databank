@@ -25,12 +25,18 @@ async function parseCharacterDocx(filePath) {
     // Find matching image file (with species suffix)
     // Extract first word of character name for matching (e.g., "DEEKA OF BRIGHT TREE" -> "Deeka")
     const firstWord = fileName.split(/\s+/)[0];
-    const imageFiles = await fs.readdir(path.join(__dirname, '..', 'Source FIles'));
-    const matchingImage = imageFiles.find(f => 
-      f.endsWith('.png') && 
+    const sourceFiles = await fs.readdir(path.join(__dirname, '..', 'Source FIles'));
+    const matchingImage = sourceFiles.find(f =>
+      f.endsWith('.png') &&
       f.toLowerCase().startsWith(firstWord.toLowerCase())
     );
-    
+
+    // Find matching PDF file (exact match by name)
+    const matchingPdf = sourceFiles.find(f =>
+      f.endsWith('.pdf') &&
+      f.toLowerCase().replace('.pdf', '') === fileName.toLowerCase()
+    );
+
     // Extract species from image filename (e.g., "DavinKorr-Human.png" -> "Human")
     let species = 'Unknown';
     if (matchingImage) {
@@ -63,6 +69,7 @@ async function parseCharacterDocx(filePath) {
       affiliation: 'Rebel Alliance',
       status: 'Active',
       imageUrl: `/images/${imageFileName}`,
+      pdfUrl: matchingPdf ? `/pdfs/${matchingPdf}` : `/pdfs/${name}.pdf`,
       createdAt: new Date().toISOString(),
     };
   } catch (error) {
