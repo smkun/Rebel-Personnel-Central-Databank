@@ -44,3 +44,24 @@
     1. Configure Tailwind for Rebel theme.
     2. Create `convert-stories-rebel.js` script.
     3. Process source `.docx` files (Blocked by missing data).
+
+## Session Summary 2025-11-21 (Afternoon)
+- **Changes**:
+    - Created `convert-stories-rebel.js` script to parse .docx files into JSON (10 characters processed).
+    - Fixed backstory extraction to capture full text (removed 500 char limit).
+    - Created `convert-images.js` script using sharp library.
+    - Converted 10 PNG portraits to WebP format (85-93% file size reduction).
+    - Placed optimized images in `/web/public/images/`.
+    - Updated JSON imageUrl paths to reference WebP files with species suffixes.
+    - Created GitHub repository: `smkun/Rebel-Personnel-Central-Databank`.
+    - Pushed 6 commits (247 objects, 39.73 MiB) to remote.
+- **New Tasks**:
+    - Improve species extraction from .docx files (currently showing "Unknown").
+    - Update Character interface in `/packages/types` to match JSON structure.
+    - Create API endpoint to serve character data.
+- **Risks**:
+    - **MEDIUM**: Species field extraction needs improvement for accurate character data.
+- **Next 3 Tasks**:
+    1. Update Character interface in `/packages/types`.
+    2. Create API endpoint to serve character data.
+    3. Build Character Grid page (Phase 3).
