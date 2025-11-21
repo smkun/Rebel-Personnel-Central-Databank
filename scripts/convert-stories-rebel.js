@@ -22,31 +22,25 @@ async function parseCharacterDocx(filePath) {
     // Basic parsing - extract sections
     const lines = text.split('\n').filter(line => line.trim());
     
-    // Try to identify species from filename or content
-    let species = 'Unknown';
-    const speciesMatch = fileName.match(/-([\w]+)\.png/i);
-    if (speciesMatch) {
-      species = speciesMatch[1];
-    } else {
-      // Look for species in text
-      const speciesLine = lines.find(line => 
-        line.toLowerCase().includes('species:') || 
-        line.toLowerCase().includes('race:')
-      );
-      if (speciesLine) {
-        species = speciesLine.split(':')[1]?.trim() || species;
-      }
-    }
-    
-    // Extract full backstory text
-    const backstory = text.trim();
-    
     // Find matching image file (with species suffix)
     const imageFiles = await fs.readdir(path.join(__dirname, '..', 'Source FIles'));
     const matchingImage = imageFiles.find(f => 
       f.endsWith('.png') && 
       f.toLowerCase().startsWith(fileName.toLowerCase().replace(/\s+/g, ''))
     );
+    
+    // Extract species from image filename (e.g., "DavinKorr-Human.png" -> "Human")
+    let species = 'Unknown';
+    if (matchingImage) {
+      const speciesMatch = matchingImage.match(/-([^.]+)\.png$/i);
+      if (speciesMatch) {
+        species = speciesMatch[1];
+      }
+    }
+    
+    // Extract full backstory text
+    const backstory = text.trim();
+    
     const imageFileName = matchingImage ? matchingImage.replace('.png', '.webp') : `${fileName}.webp`;
     
     return {

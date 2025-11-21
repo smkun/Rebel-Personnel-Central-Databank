@@ -28,7 +28,7 @@
 - [ ] Audit accessibility (Completed: )
 
 ## Newly Discovered Tasks
-- [ ] Improve species extraction from .docx files (currently showing "Unknown")
+- [x] Improve species extraction from .docx files (currently showing "Unknown") (Completed: 2025-11-21)
 - [x] Copy character portrait images to `/web/public/images` (Completed: 2025-11-21)
 - [x] Update Character interface in `/packages/types` to match JSON structure (Completed: 2025-11-21)
 - [x] Create API endpoint to serve character data (Completed: 2025-11-21)
