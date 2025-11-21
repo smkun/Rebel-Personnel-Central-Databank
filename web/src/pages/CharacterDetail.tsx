@@ -1,56 +1,20 @@
-import { useEffect, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
-import type { Character, ApiResponse } from '@rpcd/types';
+import type { Character } from '@rpcd/types';
 import { BaseLayout } from '../components/BaseLayout';
-
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001';
+import charactersData from '../data/all-characters.json';
 
 export function CharacterDetail() {
   const { id } = useParams<{ id: string }>();
-  const [character, setCharacter] = useState<Character | null>(null);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const characters = charactersData as Character[];
+  const character = characters.find(c => c.id === id);
 
-  useEffect(() => {
-    async function fetchCharacter() {
-      if (!id) return;
-      
-      try {
-        const response = await fetch(`${API_URL}/api/characters/${id}`);
-        const data: ApiResponse<Character> = await response.json();
-        
-        if (data.error) {
-          setError(data.error);
-        } else {
-          setCharacter(data.data);
-        }
-      } catch (err) {
-        setError(err instanceof Error ? err.message : 'Failed to load character');
-      } finally {
-        setLoading(false);
-      }
-    }
-
-    fetchCharacter();
-  }, [id]);
-
-  if (loading) {
-    return (
-      <BaseLayout showBackButton>
-        <div className="flex items-center justify-center min-h-[60vh]">
-          <div className="text-yellow-500 font-heading text-2xl">Loading personnel data...</div>
-        </div>
-      </BaseLayout>
-    );
-  }
-
-  if (error || !character) {
+  if (!character) {
     return (
       <BaseLayout showBackButton>
         <div className="flex items-center justify-center min-h-[60vh]">
           <div className="text-center">
             <div className="text-red-500 font-heading text-2xl mb-4">
-              {error || 'Character not found'}
+              Character not found
             </div>
             <Link to="/" className="text-yellow-500 hover:text-yellow-400 underline">
               Return to Personnel Database

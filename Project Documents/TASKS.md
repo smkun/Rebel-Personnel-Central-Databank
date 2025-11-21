@@ -43,6 +43,7 @@
 - [x] Create Wings of Defiance campaign story page (Completed: 2025-11-21)
 - [x] Add Star Wars fonts (Distant Galaxy and Aurebesh) (Completed: 2025-11-21)
 - [x] Enhance Konami code easter egg with font translation (Completed: 2025-11-21)
+- [x] Convert to fully static site (remove API dependency) (Completed: 2025-11-21)
 
 ## Next 5 tasks to run
 

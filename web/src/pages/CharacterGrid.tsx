@@ -1,55 +1,10 @@
-import { useEffect, useState } from 'react';
-import type { Character, ApiResponse } from '@rpcd/types';
+import type { Character } from '@rpcd/types';
 import { CharacterCard } from '../components/CharacterCard';
 import { BaseLayout } from '../components/BaseLayout';
-
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001';
+import charactersData from '../data/all-characters.json';
 
 export function CharacterGrid() {
-  const [characters, setCharacters] = useState<Character[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
-
-  useEffect(() => {
-    async function fetchCharacters() {
-      try {
-        const response = await fetch(`${API_URL}/api/characters`);
-        const data: ApiResponse<Character[]> = await response.json();
-        
-        if (data.error) {
-          setError(data.error);
-        } else {
-          setCharacters(data.data);
-        }
-      } catch (err) {
-        setError(err instanceof Error ? err.message : 'Failed to load characters');
-      } finally {
-        setLoading(false);
-      }
-    }
-
-    fetchCharacters();
-  }, []);
-
-  if (loading) {
-    return (
-      <BaseLayout>
-        <div className="flex items-center justify-center min-h-[60vh]">
-          <div className="text-yellow-500 font-heading text-2xl">Loading personnel data...</div>
-        </div>
-      </BaseLayout>
-    );
-  }
-
-  if (error) {
-    return (
-      <BaseLayout>
-        <div className="flex items-center justify-center min-h-[60vh]">
-          <div className="text-red-500 font-heading text-2xl">Error: {error}</div>
-        </div>
-      </BaseLayout>
-    );
-  }
+  const characters = charactersData as Character[];
 
   return (
     <BaseLayout>
