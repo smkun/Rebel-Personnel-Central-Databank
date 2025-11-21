@@ -22,15 +22,15 @@
 - [x] Style `StoryCard` component (Completed: 2025-11-21)
 - [x] Build Character Grid page (Completed: 2025-11-21)
 - [x] Build Character Detail page (Completed: 2025-11-21)
-- [ ] Implement sort functionality (Completed: )
+- [x] ~~Implement sort functionality~~ (Removed: 2025-11-21) - Not needed
 
 ### Phase 4: Polish & Easter Eggs
 
 - [x] Add "Wings of Defiance" footer (Completed: 2025-11-21)
 - [x] Implement console log easter eggs (Completed: 2025-11-21)
 - [x] Implement character sheet download (Completed: 2025-11-21)
-- [ ] Verify mobile responsiveness (Completed: )
-- [ ] Audit accessibility (Completed: )
+- [x] Verify mobile responsiveness (Completed: 2025-11-21)
+- [x] Audit accessibility (Completed: 2025-11-21)
 
 ## Newly Discovered Tasks
 
@@ -62,7 +62,7 @@
 6. Test PDF downloads across all characters
 7. Run npm audit and fix security vulnerabilities
 8. Verify mobile responsiveness
-9. Implement sort functionality for character grid
+9. ~~Implement sort functionality for character grid~~ (Removed: 2025-11-21)
 
 ## Maintenance
 
