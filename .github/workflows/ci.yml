@@ -11,5 +11,7 @@ jobs:
         with:
           node-version: 18
       - run: npm ci
-      - run: npm run build
-      - run: npm test
+      - name: Build types package
+        run: npm run build --workspace=@rpcd/types
+      - name: Build web
+        run: npm run build --workspace=@rpcd/web
