@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-stone-800: #292524;
+  --color-stone-900: #1c1917;
+  --color-yellow-500: #eab308;
+  --color-red-500: #ef4444;
+
+  --font-sans: "Exo 2", sans-serif;
+  --font-heading: "Rajdhani", sans-serif;
+  --font-mono: "Roboto Mono", monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-stone-900 text-stone-100 font-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
