@@ -11,5 +11,9 @@
     "build": "npm run build --workspaces",
     "test": "npm run test --workspaces",
     "lint": "npm run lint --workspaces"
+  },
+  "devDependencies": {
+    "fs-extra": "^11.3.2",
+    "mammoth": "^1.11.0"
   }
 }

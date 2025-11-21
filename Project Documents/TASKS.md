@@ -5,12 +5,12 @@
 ### Phase 1: Setup & Configuration
 - [x] Initialize project structure (Completed: 2025-11-21)
 - [x] Install dependencies (Completed: 2025-11-21)
-- [ ] Configure Tailwind for Rebel theme (Completed: )
+- [x] Configure Tailwind for Rebel theme (Completed: 2025-11-21)
 - [x] Setup asset directories (Completed: 2025-11-21)
 
 ### Phase 2: Content Engineering
-- [ ] Create `convert-stories-rebel.js` script (Completed: )
-- [ ] Process source `.docx` files (Completed: )
+- [x] Create `convert-stories-rebel.js` script (Completed: 2025-11-21)
+- [x] Process source `.docx` files (Completed: 2025-11-21)
 - [ ] Optimize character portraits (Completed: )
 - [ ] Verify MDX generation (Completed: )
 
@@ -28,7 +28,10 @@
 - [ ] Audit accessibility (Completed: )
 
 ## Newly Discovered Tasks
-- [ ] (Add tasks here as they arise)
+- [ ] Improve species extraction from .docx files (currently showing "Unknown")
+- [ ] Copy character portrait images to `/web/public/images`
+- [ ] Update Character interface in `/packages/types` to match JSON structure
+- [ ] Create API endpoint to serve character data
 
 ## Next 5 tasks to run
 1. Initialize project structure

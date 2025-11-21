@@ -1,0 +1,102 @@
+[
+  {
+    "id": "davin-korr",
+    "name": "DAVIN KORR",
+    "species": "Unknown",
+    "backstory": "DAVIN KORR: PRECISION AND DOUBT\n\n\n\nCorellia bred pilots the way other worlds bred farmers. In the working districts, children learned thrust ratios before mathematics, understood engine tolerances before poetry. Davin Korr grew up watching freighters lift from the shipyards where his father calibrated navigation systems sixty hours per week.\n\nThe Korr family lived in housing blocks three kilometers from the main assembly lines. His mother coordinated shipping manifests for a merchant consortium....",
+    "affiliation": "Rebel Alliance",
+    "status": "Active",
+    "imageUrl": "/images/DAVIN KORR.png",
+    "createdAt": "2025-11-21T14:46:24.077Z"
+  },
+  {
+    "id": "deeka-of-bright-tree",
+    "name": "DEEKA OF BRIGHT TREE",
+    "species": "Unknown",
+    "backstory": "DEEKA OF BRIGHT TREE: UNDERSTANDING PREY\n\n\n\nEwok culture measured worth through three skills. Reading the forest. Tracking prey. And knowing when to strike versus when to wait.\n\nDeeka of Bright Tree mastered all three before her tenth season.\n\nHer village occupied the mid-canopy levels of Endor's ancient forests, where generations had learned to move through branches that would kill careless climbers. The tribe numbered two hundred. They managed their territory through careful attention to preda...",
+    "affiliation": "Rebel Alliance",
+    "status": "Active",
+    "imageUrl": "/images/DEEKA OF BRIGHT TREE.png",
+    "createdAt": "2025-11-21T14:46:24.100Z"
+  },
+  {
+    "id": "eddick-kael",
+    "name": "EDDICK KAEL",
+    "species": "Unknown",
+    "backstory": "EDDICK KAEL: MAPPING THE MARGINS\n\n\n\nRodian culture celebrated hunters. The most skilled trackers earned clan status. The best marksmen gained political influence. Success was measured in confirmed kills and competitive rankings that determined social position.\n\nEddick Kael never fired a shot in competition.\n\nHe grew up on Rodia in the commercial districts of Equator City, where his family operated a small cartography business. His father mapped trade routes for merchant guilds. His mother proces...",
+    "affiliation": "Rebel Alliance",
+    "status": "Active",
+    "imageUrl": "/images/EDDICK KAEL.png",
+    "createdAt": "2025-11-21T14:46:24.121Z"
+  },
+  {
+    "id": "garron-vosh",
+    "name": "GARRON VOSH",
+    "species": "Unknown",
+    "backstory": "GARRON VOSH: THE COST OF RESPECTABILITY\n\n\n\nCore Worlds nobility measured worth through three metrics. Bloodline determined starting position. Wealth maintained that position. And political influence decided whether your family ascended or declined across generations.\n\nGarron Vosh inherited adequate measures of all three.\n\nThe Vosh family held estates on Coruscant's western continent, where the oldest noble houses maintained properties that predated the Republic's current governmental structure....",
+    "affiliation": "Rebel Alliance",
+    "status": "Active",
+    "imageUrl": "/images/GARRON VOSH.png",
+    "createdAt": "2025-11-21T14:46:24.139Z"
+  },
+  {
+    "id": "hakk-garak",
+    "name": "HAKK GARAK",
+    "species": "Unknown",
+    "backstory": "HAKK GARAK: THE WEIGHT OF SURVIVAL\n\n\n\nWookiee culture taught that life debts were sacred. That honor measured itself through loyalty. That strength served those who could not protect themselves.\n\nHakk Garak learned these principles in the wroshyr forests of Kashyyyk, where his family maintained a settlement three hundred meters above the forest floor. His father was a master craftsman who built the suspension bridges connecting different settlement levels. His mother handled resource coordinatio...",
+    "affiliation": "Rebel Alliance",
+    "status": "Active",
+    "imageUrl": "/images/HAKK GARAK.png",
+    "createdAt": "2025-11-21T14:46:24.156Z"
+  },
+  {
+    "id": "rytar-fenn",
+    "name": "RYTAR FENN",
+    "species": "Unknown",
+    "backstory": "RYTAR FENN: TEACHING THE SKY\n\n\n\nSullustan culture bred pilots the way other species bred farmers. In the cavern cities of Sullust, children learned navigation before mathematics, understood thrust dynamics before history. The planet's turbulent atmosphere and underground civilization meant survival required beings who could fly through conditions that killed careless navigators.\n\nRytar Fenn learned to fly at age seven in his family's cargo hauler, navigating the thermal currents between Sullust'...",
+    "affiliation": "Rebel Alliance",
+    "status": "Active",
+    "imageUrl": "/images/RYTAR FENN.png",
+    "createdAt": "2025-11-21T14:46:24.172Z"
+  },
+  {
+    "id": "torvok-brell",
+    "name": "TORVOK BRELL",
+    "species": "Unknown",
+    "backstory": "TORVOK BRELL: PATTERNS IN THE DATA\n\n\n\nBothan intelligence networks operated on principles older than the Republic. Information was currency. Secrets were leverage. And knowledge, properly applied, shaped outcomes more reliably than weapons.\n\nTorvok Brell learned these principles in the archives beneath Drev'starn, where his clan maintained data repositories spanning four centuries. His grandfather had coordinated intelligence operations during the Stark Hyperspace War. His mother decoded Separat...",
+    "affiliation": "Rebel Alliance",
+    "status": "Active",
+    "imageUrl": "/images/TORVOK BRELL.png",
+    "createdAt": "2025-11-21T14:46:24.186Z"
+  },
+  {
+    "id": "verik-jallo",
+    "name": "VERIK JALLO",
+    "species": "Unknown",
+    "backstory": "VERIK JALLO: PROFESSIONAL DISTANCE\n\n\n\nBounty hunting required three skills. Finding targets who did not want to be found. Subduing targets without killing them unless the contract specified otherwise. And maintaining emotional distance from what happened after you delivered them.\n\nVerik Jallo mastered all three by age twenty-two.\n\nHe grew up on Corellia in the neighborhoods where factory workers lived between shifts and families measured stability in months of consecutive employment. His father...",
+    "affiliation": "Rebel Alliance",
+    "status": "Active",
+    "imageUrl": "/images/VERIK JALLO.png",
+    "createdAt": "2025-11-21T14:46:24.200Z"
+  },
+  {
+    "id": "vos-tarsk",
+    "name": "VOS TARSK",
+    "species": "Unknown",
+    "backstory": "VOS TARSK: BUILT TO LAST\n\n\n\nZabrak engineering culture held one principle above all others: if you built something properly, it should outlast the person who built it.\n\nVos Tarsk learned this in his family's repair facility on Zaltos IV, where three generations had maintained a reputation for work that did not fail. His grandfather had established the business repairing atmospheric processors during the colony's early expansion. His father had expanded into starship systems when the planet becam...",
+    "affiliation": "Rebel Alliance",
+    "status": "Active",
+    "imageUrl": "/images/VOS TARSK.png",
+    "createdAt": "2025-11-21T14:46:24.212Z"
+  },
+  {
+    "id": "zenn-kiaran",
+    "name": "ZENN KIARAN",
+    "species": "Unknown",
+    "backstory": "ZENN KI’ARAN: ACCEPTABLE DISTANCES\n\n\n\nRyloth taught its children that freedom had a price. For Twi'leks, that price was usually paid in advance, collected by whoever controlled the spaceports, and negotiated by people who treated your family like inventory.\n\nZenn Ki'aran learned these economics before he learned to read.\n\nHis clan occupied the lower warrens of Lessu, where sunlight reached the streets for maybe three hours daily and air circulation depended on century-old ventilation systems tha...",
+    "affiliation": "Rebel Alliance",
+    "status": "Active",
+    "imageUrl": "/images/ZENN KIARAN.png",
+    "createdAt": "2025-11-21T14:46:24.226Z"
+  }
+]
