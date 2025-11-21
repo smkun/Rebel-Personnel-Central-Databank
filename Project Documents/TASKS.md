@@ -16,7 +16,7 @@
 
 ### Phase 3: UI/UX Implementation
 - [x] Update `BaseLayout` styles (Completed: 2025-11-21)
-- [ ] Style `StoryCard` component (Completed: )
+- [x] Style `StoryCard` component (Completed: 2025-11-21)
 - [x] Build Character Grid page (Completed: 2025-11-21)
 - [x] Build Character Detail page (Completed: 2025-11-21)
 - [ ] Implement sort functionality (Completed: )
@@ -34,11 +34,18 @@
 - [x] Create API endpoint to serve character data (Completed: 2025-11-21)
 
 ## Next 5 tasks to run
-1. Create API endpoint to serve character data
-2. Improve species extraction from .docx files
-3. Build Character Grid page
-4. Build Character Detail page
-5. Update `BaseLayout` styles
+1. ~~Create API endpoint to serve character data~~ ✅ (Completed: 2025-11-21)
+2. ~~Improve species extraction from .docx files~~ ✅ (Completed: 2025-11-21)
+3. ~~Build Character Grid page~~ ✅ (Completed: 2025-11-21)
+4. ~~Build Character Detail page~~ ✅ (Completed: 2025-11-21)
+5. ~~Update `BaseLayout` styles~~ ✅ (Completed: 2025-11-21)
+
+## Suggested Next 5 Tasks
+1. Implement sort functionality (by name, species, affiliation)
+2. Add "Wings of Defiance" easter eggs to UI
+3. Fix Tailwind v4 linting warnings
+4. Run npm audit and fix security vulnerabilities
+5. Verify mobile responsiveness
 
 ## Maintenance
 - [ ] Dependency audit        Completed:
