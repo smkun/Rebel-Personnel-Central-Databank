@@ -158,3 +158,37 @@
     3. Test PDF downloads across all 10 characters.
     4. Run npm audit and fix security vulnerabilities.
     5. Verify mobile responsiveness and Wings of Defiance page layout on small screens.
+
+## Session Summary 2025-11-21 (Late Night - Static Build & Production Deployment)
+
+- **Changes**:
+  - **Static Site Conversion**: Removed API server dependency entirely. Converted site to fully static build by:
+    - Copied character data JSON to `web/src/data/all-characters.json`
+    - Updated `CharacterGrid.tsx` and `CharacterDetail.tsx` to import JSON directly instead of fetching from API
+    - Removed all `useState`, `useEffect`, and API fetch calls
+  - **HashRouter Migration**: Switched from `BrowserRouter` to `HashRouter` in `App.tsx` to enable deployment without server-side routing configuration. URLs now use hash format: `https://32gamers.com/rpcd/#/character/davin-korr`
+  - **Production Path Fixes**: Multiple iterations to fix asset paths for subdirectory deployment:
+    - Added `base: '/rpcd/'` to `vite.config.ts`
+    - Updated all image URLs in `all-characters.json` from `/images/` to `/rpcd/images/`
+    - Updated all PDF URLs in `all-characters.json` from `/pdfs/` to `/rpcd/pdfs/`
+    - Fixed Rebel Alliance icon paths in `BaseLayout.tsx` and `WingsOfDefiance.tsx` to use `/rpcd/images/ra.png`
+    - Build command now requires explicit `--base=/rpcd/` flag: `npm run build -- --base=/rpcd/`
+  - **Production Deployment**: Site now deploys as static files to `https://32gamers.com/rpcd/` without requiring any server configuration, API endpoints, or .htaccess files.
+- **Technical Decisions**:
+  - **React over Astro**: Originally intended to match ICSD's Astro stack, but proceeded with React due to existing implementation. HashRouter workaround enables static deployment without server-side routing.
+  - **Hardcoded /rpcd/ paths**: Asset paths are hardcoded for the specific deployment subdirectory. This means the site is not portable to different base URLs without rebuilding.
+- **Build Artifacts**:
+  - `web/dist/` contains production-ready static files
+  - Bundle size: ~357 KB JS, ~16 KB CSS
+  - All fonts, images, and PDFs copied to dist folder
+- **Risks**:
+  - **MEDIUM**: HashRouter URLs contain `#` which may affect SEO and shareability
+  - **LOW**: Hardcoded paths require rebuild for different deployment locations
+- **Lessons Learned**:
+  - Vite's `base` config in `vite.config.ts` may not apply during build without explicit `--base` flag
+  - BrowserRouter requires server-side fallback routing; HashRouter works for pure static hosting
+  - All asset references (images, PDFs, fonts) must include base path for subdirectory deployments
+- **Deployment Steps**:
+    1. Run `cd web && npm run build -- --base=/rpcd/`
+    2. Upload contents of `web/dist/` to server's `/rpcd/` directory
+    3. Access at `https://32gamers.com/rpcd/`

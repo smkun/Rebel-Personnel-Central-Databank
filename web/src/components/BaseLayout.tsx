@@ -53,7 +53,7 @@ export function BaseLayout({ children, title = 'REBEL PERSONNEL CENTRAL DATABANK
           <div className="flex items-center gap-4">
             {/* Rebel Alliance Icon */}
             <img
-              src="/images/ra.png"
+              src="/rpcd/images/ra.png"
               alt="Rebel Alliance"
               className="w-12 h-12 shrink-0 cursor-pointer hover:opacity-80 transition-opacity"
               onClick={() => navigate('/wings-of-defiance')}

@@ -44,6 +44,18 @@
 - [x] Add Star Wars fonts (Distant Galaxy and Aurebesh) (Completed: 2025-11-21)
 - [x] Enhance Konami code easter egg with font translation (Completed: 2025-11-21)
 - [x] Convert to fully static site (remove API dependency) (Completed: 2025-11-21)
+- [x] Switch to HashRouter for static hosting compatibility (Completed: 2025-11-21)
+- [x] Fix production asset paths for /rpcd/ subdirectory deployment (Completed: 2025-11-21)
+- [x] Deploy to production at `https://32gamers.com/rpcd/` (Completed: 2025-11-21)
+
+### Phase 5: Production Deployment
+
+- [x] Convert from BrowserRouter to HashRouter (Completed: 2025-11-21)
+- [x] Add base path configuration to vite.config.ts (Completed: 2025-11-21)
+- [x] Update all image URLs in JSON with /rpcd/ prefix (Completed: 2025-11-21)
+- [x] Update all PDF URLs in JSON with /rpcd/ prefix (Completed: 2025-11-21)
+- [x] Fix Rebel Alliance icon paths in components (Completed: 2025-11-21)
+- [x] Build and deploy static distribution (Completed: 2025-11-21)
 
 ## Next 5 tasks to run
 

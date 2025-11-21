@@ -19,7 +19,7 @@ export function WingsOfDefiance() {
           <div className="bg-stone-800 border-2 border-yellow-500 rounded-lg p-8 mb-8">
             <div className="flex items-center gap-4 mb-4">
               <img
-                src="/images/ra.png"
+                src="/rpcd/images/ra.png"
                 alt="Rebel Alliance"
                 className="w-16 h-16"
               />
