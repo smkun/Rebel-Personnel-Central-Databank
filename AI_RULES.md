@@ -65,3 +65,23 @@
     1. Update Character interface in `/packages/types`.
     2. Create API endpoint to serve character data.
     3. Build Character Grid page (Phase 3).
+
+## Session Summary 2025-11-21 (API & UI Development)
+- **Changes**:
+    - **API Development**: Created Express server with two endpoints (`GET /api/characters`, `GET /api/characters/:id`).
+    - **Species Extraction Fix**: Updated `convert-stories-rebel.js` to extract species from PNG filenames (e.g., `DavinKorr-Human.png` → `Human`). All 10 characters now have correct species (Human, Ewok, Rhodian, Wookie, Sullustan, Bothan, Zabrak, TwiLek).
+    - **Character Grid Page**: Built responsive grid with `CharacterCard` component featuring hover effects, species badges, and Rebel theme styling (yellow/red borders).
+    - **Character Detail Page**: Created two-column layout with sticky sidebar, full backstory display, and character stats. Integrated React Router with routes (`/`, `/character/:id`).
+    - **BaseLayout Component**: Created shared layout component for consistent header/footer across all pages. Refactored both CharacterGrid and CharacterDetail to use it.
+    - Pushed 5 new commits to GitHub (9 total commits).
+- **New Tasks**:
+    - Implement sort functionality for character grid.
+    - Add easter eggs from Wings of Defiance campaign.
+    - Deploy to production.
+- **Risks**:
+    - **LOW**: Tailwind v4 linting warnings in `web/src/index.css` (non-blocking).
+    - **LOW**: 2 moderate npm security vulnerabilities in web dependencies (need audit).
+- **Next 3 Tasks**:
+    1. Implement sort functionality (by name, species, affiliation).
+    2. Add Wings of Defiance easter eggs to UI.
+    3. Fix Tailwind v4 linting issues.
