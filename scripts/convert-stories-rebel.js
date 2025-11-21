@@ -41,6 +41,14 @@ async function parseCharacterDocx(filePath) {
     // Extract full backstory text
     const backstory = text.trim();
     
+    // Find matching image file (with species suffix)
+    const imageFiles = await fs.readdir(path.join(__dirname, '..', 'Source FIles'));
+    const matchingImage = imageFiles.find(f => 
+      f.endsWith('.png') && 
+      f.toLowerCase().startsWith(fileName.toLowerCase().replace(/\s+/g, ''))
+    );
+    const imageFileName = matchingImage ? matchingImage.replace('.png', '.webp') : `${fileName}.webp`;
+    
     return {
       id: fileName.toLowerCase().replace(/\s+/g, '-'),
       name,
@@ -48,7 +56,7 @@ async function parseCharacterDocx(filePath) {
       backstory,
       affiliation: 'Rebel Alliance',
       status: 'Active',
-      imageUrl: `/images/${fileName.replace(/\s+/g, '')}.webp`,
+      imageUrl: `/images/${imageFileName}`,
       createdAt: new Date().toISOString(),
     };
   } catch (error) {
